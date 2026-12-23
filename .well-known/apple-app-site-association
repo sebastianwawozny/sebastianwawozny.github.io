@@ -1,5 +1,17 @@
 {
   "webcredentials": {
     "apps": ["GRSZHPN5N7.com.sebastianwawozny.lrtvos2.lab"]
+  },
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GRSZHPN5N7.com.sebastianwawozny.lrtvos2.lab"],
+        "components": [
+          { "/": "/", "comment": "Root path" },
+          { "/": "*/home/*", "comment": "Home pages" },
+          { "/": "*/playVideo", "comment": "Play video" }
+        ]
+      }
+    ]
   }
 }
